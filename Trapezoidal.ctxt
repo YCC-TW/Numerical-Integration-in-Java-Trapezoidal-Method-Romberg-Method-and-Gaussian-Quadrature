@@ -1,0 +1,12 @@
+#BlueJ class context
+comment0.target=Trapezoidal
+comment0.text=\r\n\ Trapezoidal\ method\ class.\r\n\r\n\ @Yu-Cheng\ Chang\r\n\ @04-11-2022\r\n
+comment1.params=x0\ xn\ n
+comment1.target=Trapezoidal(double,\ double,\ double)
+comment2.params=x
+comment2.target=double\ f(double)
+comment2.text=\r\n\ @param\ x\ value\r\n\ @return\ the\ value\ of\ f(x)\r\n
+comment3.params=
+comment3.target=double\ trapezoidal()
+comment3.text=\r\n\ @return\ the\ value\ by\ applying\ Trapezoidal\ method\r\n
+numComments=4
